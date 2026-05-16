@@ -1,0 +1,8 @@
+Hello team,
+
+Please contact Rohit at rohit@example.com for project details.
+For internship support, email support@codealpha.tech.
+You can also reach the HR team at hr.department@example.org.
+
+Duplicate example: rohit@example.com
+

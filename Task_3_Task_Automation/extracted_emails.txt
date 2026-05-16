@@ -1,0 +1,3 @@
+hr.department@example.org
+rohit@example.com
+support@codealpha.tech
